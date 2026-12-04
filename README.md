@@ -4,6 +4,7 @@ Code for
 
 > E. Seiffert, A. M. Houben, J. Soriano, A. Levina. *Connectivity motifs shape
 > single-neuron timescales independently of spatial locality.*
+> Submitted; the link to the paper will follow.
 
 | folder | content |
 |---|---|
